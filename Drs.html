@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DRS | Video Hub</title>
+
+  <!-- Font Awesome CDN for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-5zrjWyFqVnhU8SbPkkknhGYPEnLnxEo9mw3fwfY2UcMeWcXgCo4KiF0E7yl4WhUBjaZJ7Us+TS5CIBxjO/Cl9A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+   
+
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f0f0f;
+            color: #ffffff;
+        }
+
+        header {
+            background-color: #000000;
+            padding: 20px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1f1f1f;
+        }
+
+        header h1 {
+            color: #ecfd01;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #bbbbbb;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a i {
+            margin-right: 8px;
+            color: #1da1f2;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+
+    main {
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    main img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 0 5px rgba(255, 255, 255, 0.05);
+    }
+
+    main img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1);
+    }
+
+    footer {
+      background-color: #000000;
+      color: #888888;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      border-top: 1px solid #1f1f1f;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 10px;
+      }
+
+      .header-left {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header-left">
+      <img src="https://i.pinimg.com/736x/97/c7/24/97c72403e2878593f07961704d43eb85.jpg" height="70" width="70" alt="Logo">
+      <img src="https://i.pinimg.com/736x/33/ba/73/33ba73eee6b06c798a604bb446c5769b.jpg" height="70" width="120" alt="Harry Potter">
+    </div>
+    <nav>
+      <a href="/Home"><i class="fas fa-house"></i>Home</a>
+      <a href="/about"><i class="fas fa-info-circle"></i>About</a>
+      <a href="/contact"><i class="fas fa-envelope"></i>Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Poster Gallery -->
+    <img src="https://cdn.shopify.com/s/files/1/0057/3728/3618/files/9c0a783505db76a3e8f709112839fb87_e9044fcb-0df0-4fbf-8f24-aa43972460e1_500x749.jpg?v=1707245330"
+      alt="Poster">
+    <img src="https://cdn.shopify.com/s/files/1/0057/3728/3618/files/05ea4a8650ede74576c6906f4fa39a8f_c07e31bd-37f3-454e-83db-de6cf9f0d341_500x749.jpg?v=1707245508"
+      alt="Poster">
+    <img src="https://cdn.shopify.com/s/files/1/0057/3728/3618/products/06a54ad09113a5d967fb2b05bf1831b6_d9db4232-97bc-48e2-9225-9d01460115bd_500x749.jpg?v=1573588689alt="Poster">
+    
+    <img src="https://cdn.shopify.com/s/files/1/0057/3728/3618/products/2762d122c7f2b7d71fd6b14af1fe59e8_0859092a-e526-408d-8ee1-f232ce5c260e_500x749.jpg?v=1620237325 alt="Poster">
+    
+    <img src="https://cdn.shopify.com/s/files/1/0057/3728/3618/files/harry-potter-and-the-prisoner-of-azkaban_11ace17d_500x749.jpg?v=1703177650 alt="Poster">
+    
+    <img src="https://cdn.shopify.com/s/files/1/0057/3728/3618/products/b5d9f2c9dead0bb35a747c3e37fd7e11_64552931-e74b-4be7-b3b3-e105fe13d737_500x749.jpg?v=1573592581alt="Poster">
+    
+    <img src="https://cdn.shopify.com/s/files/1/0057/3728/3618/products/cf2688b254310007312d45555afda2aa_b3de0366-baa7-4ed2-be75-b7445d7ff4bd_500x749.jpg?v=1573585295alt="Poster">
+    
+    
+  </main>
+
+  <footer>
+    &copy; All Rights Reserved | DRS Media Hub
+  </footer>
+</body>
+
+</html>
